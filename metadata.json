@@ -1,0 +1,5 @@
+{
+  "name": "Marketer Dashboard",
+  "description": "A dashboard to monitor the performance of marketers and their referral links, providing key metrics and visualizations.",
+  "requestFramePermissions": []
+}
